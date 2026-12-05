@@ -1,0 +1,4 @@
+{
+  "geocoder": "https://nominatim.openstreetmap.org/search",
+  "mapEmbed": "https://www.openstreetmap.org/export/embed.html"
+}
