@@ -1,0 +1,11 @@
+# Dependencies are installed by npm (locally and on Netlify) from package-lock.json.
+# Committing them breaks builds on other platforms because of native binaries.
+node_modules/
+
+# Build output
+dist/
+
+# Local environment files (may contain secrets)
+.env
+.env.local
+.env.*.local

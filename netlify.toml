@@ -1,0 +1,5 @@
+[build]
+  # Install dependencies from package-lock.json on every build so the correct
+  # platform-specific native binaries (rolldown, lightningcss) are always present.
+  command = "npm ci --no-audit --no-fund && npm run build"
+  publish = "dist"
